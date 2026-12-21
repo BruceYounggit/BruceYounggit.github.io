@@ -8,8 +8,8 @@ let timer
 
 function localize(en) {
   root.lang = en ? 'en' : 'zh-CN'
-  document.title = 'Yunfei Gong · ' + (en ? 'Shenzhen University' : '深圳大学')
-  description.content = en ? 'Yunfei Gong, PhD student at Shenzhen University. Digital human reconstruction, 3D and 4D Gaussian splatting and multi-view crowd analysis.' : original
+  document.title = en ? 'Yunfei Gong 龚云飞 · Shenzhen University' : '龚云飞 Yunfei Gong · 深圳大学'
+  description.content = en ? 'Yunfei Gong (龚云飞), PhD student at Shenzhen University. Digital human reconstruction, 3D and 4D Gaussian splatting and multi-view crowd analysis.' : original
   language.ariaLabel = en ? '切换至中文' : 'Switch to English'
   copy.title = copy.ariaLabel = en ? 'Copy email address' : '复制邮箱'
   feedback.textContent = ''
