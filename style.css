@@ -67,10 +67,11 @@ html:has(dialog[open]){overflow:hidden}
 h3{text-wrap:balance;font:600 22px/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:-.02em;margin:7px 0}
 article p,#contact p,li{color:var(--dim);font-size:15px}
 .authors{margin-bottom:4px}
-#redgs:has(details[open]){align-items:start}
-#redgs details{margin-top:10px}
-#redgs summary{cursor:pointer;width:fit-content;color:var(--accent);font-size:14px;font-weight:600}
-#redgs details p{margin-top:12px;color:#414943;line-height:1.85}
+article:has(details[open]){align-items:start}
+article details a{color:var(--accent);overflow-wrap:anywhere;text-decoration:underline}
+article details{margin-top:10px}
+article summary{cursor:pointer;width:fit-content;color:var(--accent);font-size:14px;font-weight:600}
+article details p{margin-top:12px;color:#414943;line-height:1.85}
 .links{gap:8px 21px;flex-wrap:wrap;font-size:14px;font-weight:600;margin-top:11px}
 .links a{white-space:nowrap}
 .links svg,.all svg{width:16px;height:16px}

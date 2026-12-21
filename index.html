@@ -6,7 +6,7 @@
   <title>龚云飞（Yunfei Gong） · 深圳大学</title>
   <meta name="description" content="龚云飞（Yunfei Gong），深圳大学计算机与软件学院博士研究生。研究数字人重建与渲染、3D/4D 高斯泼溅、多视角人群分析。">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=ccf7-2">
+  <link rel="stylesheet" href="style.css?v=abstracts-1">
   <script src="site.js?v=ccf7-2" defer></script>
 </head>
 <body id="top">
@@ -101,6 +101,13 @@
           <p>比较不同视角数量下的预测结果和不确定性，用未标注图像训练人群计数模型。</p>
           <p lang="en">Ranking predictions and uncertainty across camera subsets lets us train crowd counters on unlabeled images.</p>
           <div class="links"><a href="https://arxiv.org/pdf/2512.16243"><svg aria-hidden="true"><use href="#doc"/></svg>PDF</a><a href="https://arxiv.org/abs/2512.16243">arXiv <svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://huggingface.co/papers/2512.16243"><b class="hf-icon" aria-hidden="true">🤗</b>Hugging Face</a></div>
+          <details>
+            <summary><span>论文摘要</span><span lang="en">Abstract</span></summary>
+            <p>多视角人群计数可以缓解大范围场景中严重遮挡带来的困难。但多视角图像的采集和标注成本较高，现有数据集中的同步帧和场景数量有限。除了用合成数据减少人工标注，还可以通过半监督、弱监督或无监督学习降低对标注数据的需求。</p>
+            <p>我们提出两种半监督人群计数框架，分别对输入视角数量不同的多视角融合模型的预测结果和不确定性施加排序约束。第一种方法要求，使用较少视角时的预测人数不超过使用较多视角时的预测人数。第二种方法以模型的预测误差为指导来估计不确定性，要求使用较多视角时的不确定性不高于使用较少视角时的不确定性。我们将这些约束引入半监督训练。实验表明，在标注数据有限的情况下，两种方法相较于其他半监督计数方法具有优势。</p>
+            <p lang="en">Multi-view crowd counting has been proposed to deal with the severe occlusion issue of crowd counting in large and wide scenes. However, due to the difficulty of collecting and annotating multi-view images, the datasets for multi-view counting have a limited number of multi-view frames and scenes. To solve the problem of limited data, one approach is to collect synthetic data to bypass the annotating step, while another is to propose semi-/weakly-supervised or unsupervised methods that demand less multi-view data.</p>
+            <p lang="en">In this paper, we propose two semi-supervised multi-view crowd counting frameworks by ranking the multi-view fusion models of different numbers of input views, in terms of the model predictions or the model uncertainties. Specifically, for the first method (vanilla model), we rank the multi-view fusion models’ prediction results of different numbers of camera-view inputs, namely, the model’s predictions with fewer camera views shall not be larger than the predictions with more camera views. For the second method, we rank the estimated model uncertainties of the multi-view fusion models with a variable number of view inputs, guided by the multi-view fusion models’ prediction errors, namely, the model uncertainties with more camera views shall not be larger than those with fewer camera views. These constraints are introduced into the model training in a semi-supervised fashion for multi-view counting with limited labeled data. The experiments demonstrate the advantages of the proposed multi-view model ranking methods compared with other semi-supervised counting methods.</p>
+          </details>
         </div>
       </article>
       <article>
@@ -115,12 +122,19 @@
           </a>
         </div>
         <div>
-          <div class="venue">IJCV <b>2026</b> <a class="rank" href="https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F#page=51">CCF-A <span>期刊</span><span lang="en">Journal</span></a></div>
+          <div class="venue">IJCV <b>2026</b> <a class="rank" href="https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F#page=51">CCF-A <span>期刊</span><span lang="en">Journal</span></a> <small><span>已接收</span><span lang="en">Accepted</span></small></div>
           <h3><a href="https://doi.org/10.1007/s11263-026-02778-3">SynMVCrowd: A Large Synthetic Benchmark for Multi-view Crowd Counting and Localization</a></h3>
           <p class="authors">Qi Zhang, Daijie Chen, <strong>Yunfei Gong</strong>, Hui Huang</p>
           <p>构建包含 50 个合成场景的多视角数据集，单个场景最多容纳 1,000 人，用于评估人群计数和定位方法。</p>
           <p lang="en">A benchmark with 50 synthetic scenes and up to 1,000 people per scene for evaluating crowd counting and localization.</p>
           <div class="links"><a href="https://arxiv.org/pdf/2603.23956"><svg aria-hidden="true"><use href="#doc"/></svg>PDF</a><a href="https://github.com/zqyq/SynMVCrowd"><svg aria-hidden="true"><use href="#git"/></svg>Code</a><a href="https://vcc.tech/research/2026/SynMVCrowd">Project <svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://huggingface.co/papers/2603.23956"><b class="hf-icon" aria-hidden="true">🤗</b>Hugging Face</a></div>
+          <details>
+            <summary><span>论文摘要</span><span lang="en">Abstract</span></summary>
+            <p>现有多视角人群计数与定位方法通常在较小的场景中评估，场景中的人数、相机视角和图像帧数都有限。模型容易在这些小型数据集上过拟合，因而难以通过评测比较它们在实际场景中的表现。此前，3DROM 提出了数据增强方法来缓解这一问题。</p>
+            <p>我们构建了大规模合成基准 SynMVCrowd，用于评估和比较多视角人群计数与定位方法。该基准包含 50 个合成场景，提供大量同步图像帧和相机视角，单个场景人数可达 1,000 人。我们提出的多视角人群定位与计数基线在 SynMVCrowd 上优于所有参与比较的方法。实验还表明，借助这一基准，多视角和单图像计数模型在迁移到未见过的真实场景时都能取得更好的表现。</p>
+            <p lang="en">Existing multi-view crowd counting and localization methods are evaluated under relatively small scenes with limited crowd numbers, camera views, and frames. This makes the evaluation and comparison of existing methods impractical, as small datasets are easily overfit by these methods. To avoid these issues, 3DROM [1] proposes a data augmentation method.</p>
+            <p lang="en">Instead, in this paper, we propose a large synthetic benchmark, SynMVCrowd, for more practical evaluation and comparison of multi-view crowd counting and localization tasks. The SynMVCrowd benchmark consists of 50 synthetic scenes with a large number of multi-view frames and camera views and a much larger crowd number (up to 1000), which is more suitable for large-scene multi-view crowd vision tasks. Besides, we propose strong multi-view crowd localization and counting baselines that outperform all comparison methods on the new SynMVCrowd benchmark. Moreover, we prove that better domain transferring multi-view and single-image counting performance could be achieved with the aid of the benchmark on novel new real scenes. As a result, the proposed benchmark could advance the research for multi-view and single-image crowd counting and localization to more practical applications. The codes and datasets are here: <a href="https://github.com/zqyq/SynMVCrowd">https://github.com/zqyq/SynMVCrowd</a>.</p>
+          </details>
         </div>
       </article>
       <article>
@@ -131,12 +145,19 @@
           </a>
         </div>
         <div>
-          <div class="venue">AAAI <b>2024</b> <a class="rank" href="https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F#page=57">CCF-A <span>会议</span><span lang="en">Conference</span></a></div>
+          <div class="venue">AAAI <b>2024</b> <a class="rank" href="https://www.ccf.org.cn/ccf/contentcore/resource/download?ID=112CF3BF7E1140ACEB271ADAED12A67ADFABB8FF099E40C2759502A85C8A281F#page=57">CCF-A <span>会议</span><span lang="en">Conference</span></a> <small><span>已接收</span><span lang="en">Accepted</span></small></div>
           <h3><a href="https://arxiv.org/abs/2405.19943">Multi-View People Detection in Large Scenes via Supervised View-Wise Contribution Weighting</a></h3>
           <p class="authors">Qi Zhang, <strong>Yunfei Gong</strong>, Daijie Chen, Antoni B. Chan, Hui Huang</p>
           <p>学习每个相机视角对不同位置的贡献，让模型在大场景中更准确地定位行人。</p>
           <p lang="en">Learning how much each camera contributes at each location improves pedestrian detection in large scenes.</p>
           <div class="links"><a href="https://arxiv.org/pdf/2405.19943"><svg aria-hidden="true"><use href="#doc"/></svg>PDF</a><a href="https://github.com/zqyq/Multi-view-People-Detection-in-Large-Scenes-via-Supervised-View-wise-Contribution-Weighting"><svg aria-hidden="true"><use href="#git"/></svg>Code</a><a href="https://vcc.tech/research/2024/MVD">Project <svg aria-hidden="true"><use href="#out"/></svg></a><a href="https://huggingface.co/papers/2405.19943"><b class="hf-icon" aria-hidden="true">🤗</b>Hugging Face</a></div>
+          <details>
+            <summary><span>论文摘要</span><span lang="en">Abstract</span></summary>
+            <p>基于深度学习的多视角行人检测方法在现有数据集上取得了良好效果。然而，这些方法主要在单个小型场景中训练和评估，多视角图像帧数有限，相机视角固定。在更大、更复杂的场景中，严重遮挡和相机标定误差可能降低这些方法的实用性。</p>
+            <p>我们提出一种有监督的视角贡献加权方法，在大场景下更有效地融合多台相机的信息。我们还使用大规模合成数据集来增强模型的泛化能力，并使评估和比较更贴近实际应用。通过简单的域适应方法，模型在新测试场景中的表现得到进一步改善。实验结果验证了该方法在跨场景多视角行人检测中的有效性。</p>
+            <p lang="en">Recent deep learning-based multi-view people detection (MVD) methods have shown promising results on existing datasets. However, current methods are mainly trained and evaluated on small, single scenes with a limited number of multi-view frames and fixed camera views. As a result, these methods may not be practical for detecting people in larger, more complex scenes with severe occlusions and camera calibration errors.</p>
+            <p lang="en">This paper focuses on improving multi-view people detection by developing a supervised view-wise contribution weighting approach that better fuses multi-camera information under large scenes. Besides, a large synthetic dataset is adopted to enhance the model’s generalization ability and enable more practical evaluation and comparison. The model’s performance on new testing scenes is further improved with a simple domain adaptation technique. Experimental results demonstrate the effectiveness of our approach in achieving promising cross-scene multi-view people detection performance. See code here: <a href="https://vcc.tech/research/2024/MVD">https://vcc.tech/research/2024/MVD</a>.</p>
+          </details>
         </div>
       </article>
     </section>
