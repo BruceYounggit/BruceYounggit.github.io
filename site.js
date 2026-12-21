@@ -36,3 +36,36 @@ copy.onclick = async () => {
   clearTimeout(timer)
   timer = setTimeout(() => feedback.textContent = '', 2500)
 }
+
+const viewer = document.getElementById('viewer')
+const viewport = viewer.querySelector('.viewport')
+const diagram = viewport.querySelector('img')
+const zoom = document.getElementById('zoom')
+function setZoom(expanded) {
+  viewport.classList.toggle('expanded', expanded)
+  zoom.setAttribute('aria-pressed', String(expanded))
+  zoom.textContent = root.lang === 'en' ? (expanded ? 'Fit' : 'Zoom') : (expanded ? '适应窗口' : '放大')
+  viewport.scrollTo(0, 0)
+}
+if (viewer.showModal) {
+  for (const link of document.querySelectorAll('.pipeline')) {
+    link.setAttribute('aria-haspopup', 'dialog')
+    link.onclick = event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+      event.preventDefault()
+      const article = link.closest('article')
+      const label = link.querySelector(root.lang === 'en' ? 'span[lang]' : 'span:not([lang])').textContent
+      document.getElementById('figure-title').textContent = label
+      document.getElementById('source').href = article.querySelector('.links a').href + '#page=' + link.dataset.page
+      diagram.alt = label
+      diagram.src = link.href
+      setZoom(false)
+      viewer.showModal()
+    }
+  }
+  diagram.onclick = zoom.onclick = () => setZoom(!viewport.classList.contains('expanded'))
+  document.getElementById('dismiss').onclick = () => viewer.close()
+  viewer.onclick = event => {
+    if (event.target === viewer) viewer.close()
+  }
+}

@@ -57,7 +57,12 @@
         <a class="all" href="https://scholar.google.com/citations?user=INbRChoAAAAJ&amp;hl=en"><span>全部论文</span><span lang="en">Google Scholar</span><svg aria-hidden="true"><use href="#out"/></svg></a>
       </div>
       <article>
-        <img class="plot" alt="" width="640" height="360" src="assets/ranking.webp">
+        <div class="figures">
+          <a class="pipeline" href="assets/tip-fig2-full.png" data-page="2">
+            <img class="plot" alt="MVUR Semi-MVCC" width="654" height="304" src="assets/tip-fig2.png">
+            <span>图 2 · 多视角不确定性排序</span><span lang="en">Fig. 2 · Multi-view uncertainty ranking</span>
+          </a>
+        </div>
         <div>
           <div class="venue">IEEE TIP <b>2026</b> <small><span>已接收</span><span lang="en">Accepted</span></small></div>
           <h3><a href="https://arxiv.org/abs/2512.16243">Semi-Supervised Multi-View Crowd Counting by Ranking Multi-View Fusion Models</a></h3>
@@ -68,7 +73,16 @@
         </div>
       </article>
       <article>
-        <img class="plot" alt="" width="640" height="360" src="assets/benchmark.webp" loading="lazy">
+        <div class="figures">
+          <a class="pipeline" href="assets/synmvcrowd-fig2-full.png" data-page="5">
+            <img class="plot" alt="SynMVCrowd" width="568" height="192" src="assets/synmvcrowd-fig2.png" loading="lazy">
+            <span>图 2 · 多视角人群图像生成</span><span lang="en">Fig. 2 · Crowd image generation</span>
+          </a>
+          <a class="pipeline" href="assets/synmvcrowd-fig8-full.png" data-page="12">
+            <img class="plot" alt="SynMVCrowd" width="568" height="192" src="assets/synmvcrowd-fig8.png" loading="lazy">
+            <span>图 8 · 人群定位与计数基线模型</span><span lang="en">Fig. 8 · Localization and counting baseline</span>
+          </a>
+        </div>
         <div>
           <div class="venue">IJCV <b>2026</b></div>
           <h3><a href="https://doi.org/10.1007/s11263-026-02778-3">SynMVCrowd: A Large Synthetic Benchmark for Multi-view Crowd Counting and Localization</a></h3>
@@ -79,7 +93,12 @@
         </div>
       </article>
       <article>
-        <img class="plot" alt="" width="640" height="360" src="assets/views.webp" loading="lazy">
+        <div class="figures">
+          <a class="pipeline" href="assets/aaai-fig2-full.png" data-page="2">
+            <img class="plot" alt="VWCW" width="605" height="170" src="assets/aaai-fig2.png" loading="lazy">
+            <span>图 2 · 视角贡献加权检测</span><span lang="en">Fig. 2 · View-wise contribution weighting</span>
+          </a>
+        </div>
         <div>
           <div class="venue">AAAI <b>2024</b></div>
           <h3><a href="https://arxiv.org/abs/2405.19943">Multi-View People Detection in Large Scenes via Supervised View-Wise Contribution Weighting</a></h3>
@@ -106,6 +125,15 @@
       <div class="email"><a href="mailto:gongyunfei698@gmail.com">gongyunfei698@gmail.com</a><button id="copy" hidden><svg aria-hidden="true"><use href="#duplicate"/></svg></button><small role="status"></small></div>
     </section>
   </main>
+  <dialog aria-labelledby="figure-title" id="viewer">
+    <div class="toolbar">
+      <strong id="figure-title"></strong>
+      <button id="zoom" aria-pressed="false"><span>放大</span><span lang="en">Zoom</span></button>
+      <a id="source" target="_blank" rel="noopener"><span>查看原文</span><span lang="en">View paper</span> ↗</a>
+      <button id="dismiss" autofocus><span>关闭</span><span lang="en">Close</span> ×</button>
+    </div>
+    <div class="viewport"><img alt=""></div>
+  </dialog>
   <footer class="wrap">© Yunfei Gong<a href="#top"><span>回到顶部</span><span lang="en">Back to top</span> ↑</a></footer>
 </body>
 </html>
