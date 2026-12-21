@@ -1,31 +1,111 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="Yunfei Gong" content="width=device-width, initial-scale=1.0">
-    <title>My GitHub Page</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yunfei Gong · 深圳大学</title>
+  <meta name="description" content="Yunfei Gong，深圳大学计算机与软件学院博士研究生。研究数字人重建与渲染、3D/4D 高斯泼溅、多视角人群分析。">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
-    
-    <h1>This is Yunfei Gong's personal page!</h1>
-    <img src="portrait-2.jpg"  width="100" height="220">
-    <h2></h2>
-<p> 
-    I have been a doctoral student at Shenzhen University since September 2024.
-</p>
-<p>
-    I completed my undergraduate studies at Beihang University (BUAA) from September 2015 to June 2019. After a two-year gap, I pursued my master's degree at Shenzhen University, where I studied from September 2021 to June 2024.
-</p>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 11v5c4 4 10 4 14 0v-5m3-1v6"/></symbol>
+    <symbol id="git" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.11.79-.25.79-.56v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.24 3.35.95.11-.74.41-1.24.74-1.53-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.3-.51-1.47.11-3.06 0 0 .97-.31 3.16 1.19a11 11 0 0 1 5.76 0c2.19-1.5 3.16-1.19 3.16-1.19.62 1.59.23 2.76.11 3.06.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM13 2v6h6M9 13h6m-6 4h5"/></symbol>
+    <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="duplicate" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="33" height="33" alt="">Yunfei Gong</a>
+      <nav>
+        <a href="#top"><span>简介</span><span lang="en">About</span></a>
+        <a href="#papers"><span>论文</span><span lang="en">Publications</span></a>
+        <a href="#education"><span>教育经历</span><span lang="en">Education</span></a>
+        <a href="#contact"><span>联系</span><span lang="en">Contact</span></a>
+      </nav>
+      <button id="language" hidden><svg aria-hidden="true"><use href="#world"/></svg><span>EN</span><span lang="en">中文</span></button>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <div class="intro">
+        <div class="eyebrow"><span>深圳大学 · 博士研究生</span><span lang="en">PhD student · Shenzhen University</span></div>
+        <h1>Yunfei Gong</h1>
+        <p>我在深圳大学计算机与软件学院攻读博士学位，研究<strong>数字人重建与渲染</strong>。我关注如何用 3D 和 4D 高斯泼溅，从多视角视频中还原人物的外观与动作。</p>
+        <p lang="en">I’m a PhD student at the College of Computer Science and Software Engineering, Shenzhen University. I study <strong>digital human reconstruction and rendering</strong> using 3D and 4D Gaussian splatting.</p>
+        <p>硕士期间，我主要研究多视角人群计数和行人检测，关注大场景中的遮挡问题。</p>
+        <p lang="en">My master’s research focused on multi-view crowd counting and pedestrian detection in large scenes with occlusions.</p>
+        <div class="social">
+          <a href="mailto:gongyunfei698@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg><span>邮件联系</span><span lang="en">Email</span></a>
+          <a href="https://scholar.google.com/citations?user=INbRChoAAAAJ&amp;hl=en"><svg aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
+          <a href="https://github.com/BruceYounggit"><svg aria-hidden="true"><use href="#git"/></svg>GitHub</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="assets/yunfei.jpg" alt="Yunfei Gong" width="420" height="525" fetchpriority="high">
+      </div>
+    </section>
 
-<p>
-    My passion lies in the field of artificial intelligence, with a particular interest in computer and robotic vision. I'm proficient in Python and PyTorch, and I enjoy exploring new technologies and applying them to real-world problems. I also value collaboration and believe in the power of shared knowledge to drive progress.
-</p>
-<p> 
-    Of course, you can check out my Work on <a href="https://scholar.google.com/citations?user=INbRChoAAAAJ&hl=en" target="_blank">Google Scolar</a>.
-</p>
-<p>
-    Let's connect and make something great together!
-</p>
+    <section id="papers">
+      <div class="section-head">
+        <h2><span>代表论文</span><span lang="en">Selected publications</span></h2>
+        <a class="all" href="https://scholar.google.com/citations?user=INbRChoAAAAJ&amp;hl=en"><span>全部论文</span><span lang="en">Google Scholar</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <article>
+        <img class="plot" alt="" width="640" height="360" src="assets/ranking.webp">
+        <div>
+          <div class="venue">IEEE TIP <b>2026</b> <small><span>已接收</span><span lang="en">Accepted</span></small></div>
+          <h3><a href="https://arxiv.org/abs/2512.16243">Semi-Supervised Multi-View Crowd Counting by Ranking Multi-View Fusion Models</a></h3>
+          <p class="authors">Qi Zhang, <strong>Yunfei Gong</strong>, Zhidan Xie, Zhizi Wang, Antoni B. Chan, Hui Huang</p>
+          <p>比较不同视角数量下的预测结果和不确定性，用未标注图像训练人群计数模型。</p>
+          <p lang="en">Ranking predictions and uncertainty across camera subsets lets us train crowd counters on unlabeled images.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2512.16243"><svg aria-hidden="true"><use href="#doc"/></svg>PDF</a><a href="https://arxiv.org/abs/2512.16243">arXiv <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </article>
+      <article>
+        <img class="plot" alt="" width="640" height="360" src="assets/benchmark.webp" loading="lazy">
+        <div>
+          <div class="venue">IJCV <b>2026</b></div>
+          <h3><a href="https://doi.org/10.1007/s11263-026-02778-3">SynMVCrowd: A Large Synthetic Benchmark for Multi-view Crowd Counting and Localization</a></h3>
+          <p class="authors">Qi Zhang, Daijie Chen, <strong>Yunfei Gong</strong>, Hui Huang</p>
+          <p>构建包含 50 个合成场景的多视角数据集，单个场景最多容纳 1,000 人，用于评估人群计数和定位方法。</p>
+          <p lang="en">A benchmark with 50 synthetic scenes and up to 1,000 people per scene for evaluating crowd counting and localization.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2603.23956"><svg aria-hidden="true"><use href="#doc"/></svg>PDF</a><a href="https://github.com/zqyq/SynMVCrowd"><svg aria-hidden="true"><use href="#git"/></svg>Code</a><a href="https://vcc.tech/research/2026/SynMVCrowd">Project <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </article>
+      <article>
+        <img class="plot" alt="" width="640" height="360" src="assets/views.webp" loading="lazy">
+        <div>
+          <div class="venue">AAAI <b>2024</b></div>
+          <h3><a href="https://arxiv.org/abs/2405.19943">Multi-View People Detection in Large Scenes via Supervised View-Wise Contribution Weighting</a></h3>
+          <p class="authors">Qi Zhang, <strong>Yunfei Gong</strong>, Daijie Chen, Antoni B. Chan, Hui Huang</p>
+          <p>学习每个相机视角对不同位置的贡献，让模型在大场景中更准确地定位行人。</p>
+          <p lang="en">Learning how much each camera contributes at each location improves pedestrian detection in large scenes.</p>
+          <div class="links"><a href="https://arxiv.org/pdf/2405.19943"><svg aria-hidden="true"><use href="#doc"/></svg>PDF</a><a href="https://github.com/zqyq/Multi-view-People-Detection-in-Large-Scenes-via-Supervised-View-wise-Contribution-Weighting"><svg aria-hidden="true"><use href="#git"/></svg>Code</a><a href="https://vcc.tech/research/2024/MVD">Project <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+        </div>
+      </article>
+    </section>
 
+    <section id="education">
+      <h2><span>教育经历</span><span lang="en">Education</span></h2>
+      <ul>
+        <li><div class="dates">2024.09 – <span>至今</span><span lang="en">Present</span></div><strong><span>深圳大学</span><span lang="en">Shenzhen University</span></strong><span>博士在读 · 计算机与软件学院</span><span lang="en">PhD student, Computer Science and Software Engineering</span></li>
+        <li><div class="dates">2021.09 – 2024.06</div><strong><span>深圳大学</span><span lang="en">Shenzhen University</span></strong><span>硕士 · 计算机科学</span><span lang="en">MEng, Computer Science</span></li>
+        <li><div class="dates">2015.09 – 2019.06</div><strong><span>北京航空航天大学</span><span lang="en">Beihang University</span></strong><span>本科</span><span lang="en">Bachelor’s degree</span></li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2><span>合作联系</span><span lang="en">Contact</span></h2>
+      <p>欢迎来信交流数字人重建、多视角视觉与人群分析方面的研究与合作。</p>
+      <p lang="en">For questions or collaborations on digital humans, multi-view vision or crowd analysis, please email me.</p>
+      <div class="email"><a href="mailto:gongyunfei698@gmail.com">gongyunfei698@gmail.com</a><button id="copy" hidden><svg aria-hidden="true"><use href="#duplicate"/></svg></button><small role="status"></small></div>
+    </section>
+  </main>
+  <footer class="wrap">© Yunfei Gong<a href="#top"><span>回到顶部</span><span lang="en">Back to top</span> ↑</a></footer>
 </body>
 </html>
