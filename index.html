@@ -24,7 +24,8 @@
       <a class="brand" href="#top"><img src="assets/mark.svg" width="33" height="33" alt="">Yunfei Gong</a>
       <nav>
         <a href="#top"><span>简介</span><span lang="en">About</span></a>
-        <a href="#papers"><span>论文</span><span lang="en">Publications</span></a>
+        <a href="#preprints"><span>在审论文</span><span lang="en">Preprints</span></a>
+        <a href="#papers"><span>代表论文</span><span lang="en">Papers</span></a>
         <a href="#education"><span>教育经历</span><span lang="en">Education</span></a>
         <a href="#contact"><span>联系</span><span lang="en">Contact</span></a>
       </nav>
@@ -49,6 +50,34 @@
       <div class="portrait">
         <img src="assets/yunfei.jpg" alt="Yunfei Gong" width="420" height="525" fetchpriority="high">
       </div>
+    </section>
+
+    <section id="preprints" aria-labelledby="preprints-title">
+      <h2 id="preprints-title"><span>预印本与在审论文</span><span lang="en">Preprints &amp; Under Review</span></h2>
+      <article id="redgs">
+        <div class="figures">
+          <a class="pipeline" href="assets/redgs-pipeline.png">
+            <img class="plot" alt="ReDGS" width="973" height="415" src="assets/redgs-pipeline.png">
+            <span>ReDGS · 双分支渲染流程</span><span lang="en">ReDGS · Dual-branch rendering pipeline</span>
+          </a>
+        </div>
+        <div>
+          <div class="venue">IEEE TMM <small><span>在审</span><span lang="en">Under review</span></small></div>
+          <h3>ReDGS: Reliability-Guided Dual-Branch Gaussian Splatting for Sparse-View Human Novel View Synthesis</h3>
+          <p class="authors"><strong>Yunfei Gong</strong>, Qi Zhang <span>（通讯作者）</span><span lang="en">(corresponding author)</span>, Hui Huang</p>
+          <p>ReDGS 从少量视角的人体图像中提取互补信息，融合高斯渲染和图像解码两个分支的预测结果，生成新视角下的人体图像，无需在测试时优化。</p>
+          <p lang="en">ReDGS combines complementary observations from a few input views. It blends Gaussian rendering with image decoding to synthesize new views of a person without test-time optimization.</p>
+          <details>
+            <summary><span>论文摘要</span><span lang="en">Abstract</span></summary>
+            <p>在稀疏视角下，观测不完整、跨视角对应关系不可靠，加上受几何约束的表示难以恢复精细的外观细节，使人体新视角合成面临挑战。现有的前馈式人体高斯泼溅方法通常依赖几何视角选择或特征聚合，可能丢失互补信息或引入相互冲突的观测。在可见区域有限时，仅靠显式高斯渲染也难以还原高频外观细节。</p>
+            <p>为此，我们提出由可靠性引导的双分支高斯泼溅框架 ReDGS。该方法通过几何可见性估计，在标准 SMPL-X UV 空间中建立可靠的特征锚点，再通过查询引导的聚合，从有效的源视角观测中获取互补信息。两个分支共享几何信息。高斯解码器构建显式人体表示，图像解码器通过几何引导的特征投影重建目标视角的外观。轻量级空间仲裁模块融合两个分支的预测，以提升渲染质量。</p>
+            <p>ReDGS 完全采用前馈推理，无需在测试时优化。在 MVHumanNet 和 MVHumanNet++ 上，ReDGS 在所评测的方法中表现最佳。在 DNA-Rendering 上的零样本评测也显示，面对数据分布变化时，ReDGS 具有良好的跨数据集泛化能力。</p>
+            <p lang="en">Sparse-view human novel view synthesis remains challenging due to incomplete observations, unreliable multi-view correspondences, and the difficulty of recovering fine-grained appearance from geometry-constrained representations. Existing feed-forward human Gaussian Splatting methods typically rely on geometric view selection or feature aggregation, which may either discard complementary observations or introduce conflicting evidence. Moreover, explicit Gaussian rendering alone often struggles to recover high-frequency appearance details under sparse visibility.</p>
+            <p lang="en">To address these limitations, we propose ReDGS, a Reliability-Guided Dual-Branch Gaussian Splatting framework for sparse-view human novel view synthesis. ReDGS establishes reliable feature anchors in canonical SMPL-X UV space through geometric visibility estimation and employs query-guided aggregation to retrieve complementary information from valid source observations. The resulting representation supports two geometry-coupled prediction pathways: a Gaussian Decoder that constructs an explicit human representation and an Image Decoder that reconstructs target-view appearance through geometry-guided feature projection. A lightweight spatial arbitration module integrates their predictions to improve rendering quality.</p>
+            <p lang="en">Operating entirely in a feed-forward manner without test-time optimization, ReDGS achieves state-of-the-art performance among the evaluated methods on MVHumanNet and MVHumanNet++. Zero-shot evaluation on DNA-Rendering further demonstrates its strong cross-dataset generalization capability under domain shift.</p>
+          </details>
+        </div>
+      </article>
     </section>
 
     <section id="papers">

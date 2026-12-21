@@ -56,7 +56,11 @@ if (viewer.showModal) {
       const article = link.closest('article')
       const label = link.querySelector(root.lang === 'en' ? 'span[lang]' : 'span:not([lang])').textContent
       document.getElementById('figure-title').textContent = label
-      document.getElementById('source').href = article.querySelector('.links a').href + '#page=' + link.dataset.page
+      const source = document.getElementById('source')
+      const pdf = article.querySelector('.links a')
+      source.hidden = !pdf
+      if (pdf) source.href = pdf.href + (link.dataset.page ? '#page=' + link.dataset.page : '')
+      else source.removeAttribute('href')
       diagram.alt = label
       diagram.src = link.href
       setZoom(false)
