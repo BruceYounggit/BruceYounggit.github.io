@@ -124,3 +124,4 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--dim);font-siz
 }
 @media(max-width:360px){.social{gap:9px;font-size:12px}.social a:first-child{background:none;color:var(--ink);padding:0}nav a{font-size:13px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}a,button{transition:color .18s,background-color .18s}}
+.research-topic{display:block}.research-topic .venue{margin-bottom:10px}
